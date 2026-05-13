@@ -1,0 +1,7 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"","7214","reporter1","chromium","2026-05-11","passed","2026-05-11","","reporters.spec.js","",""
+"","22007","select first and last option","chromium","2026-05-03","passed","2026-05-03","","username.spec.js","",""
+"","4254","reporter1","webkit","2026-05-11","passed","2026-05-11","","reporters.spec.js","",""
+"","25321","select first and last option","firefox","2026-05-03","passed","2026-05-03","","username.spec.js","",""
+"","10441","reporter1","firefox","2026-05-11","passed","2026-05-11","","reporters.spec.js","",""
+"","20290","select first and last option","webkit","2026-05-03","passed","2026-05-03","","username.spec.js","",""
